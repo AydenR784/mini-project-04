@@ -1,0 +1,188 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121212; /* Dark theme background */
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Header and nav */
+header {
+  background-color: #1f1f1f;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #e50914; /* Crimson Red Accent */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #e50914;
+}
+
+/* sections */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #e50914;
+  border-bottom: 1px solid #333;
+  padding-bottom: 8px;
+}
+
+/* hero */
+#hero {
+  text-align: center;
+  background-color: #1f1f1f;
+  padding: 40px 20px;
+  border-radius: 8px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #e50914;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #b20710;
+}
+
+/* featured card */
+.featured-card {
+  display: flex;
+  gap: 20px;
+  background-color: #1f1f1f;
+  padding: 20px;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.featured-card img {
+  width: 200px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Review cards */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.review-card {
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #333;
+  transition: transform 0.2s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px); /* Hover Animation Extra Credit */
+}
+
+.review-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  margin-top: 0;
+  color: #fff;
+}
+
+/* about and toppicks */
+.about-container {
+  display: flex;
+  gap: 20px;
+  background-color: #1f1f1f;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.about-container img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1f1f1f;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #e50914;
+}
+
+/* responsive design */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .featured-card, .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .featured-card img {
+    width: 100%;
+    height: auto;
+  }
+}
